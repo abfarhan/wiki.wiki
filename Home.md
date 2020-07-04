@@ -1,0 +1,2 @@
+Parser
+Parser: Reads the code line by line and check if the syntax is correct. If the code is correct then the parser produces a datastruture known as Abstract syntax tree, which is then translated into the machine langulage.
